@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 import { Livro } from './livro';
 
 @Component({
@@ -9,15 +9,8 @@ import { Livro } from './livro';
 })
 export class LivroComponent {
 
+  livro = input.required<Livro>();
   alternarFavorito() {
-    this.livro.favorito = !this.livro.favorito;
-  }
-
-  livro: Livro = {
-    titulo: "O Senhor dos Anéis",
-    autoria: "J.R.R. Tolkien",
-    favorito: false,
-    genero: "Fantasia Épica",
-    imagem: "https://m.media-amazon.com/images/I/816C1V0nb7L._UF1000,1000_QL80_.jpg"
+    this.livro().favorito = !this.livro().favorito;
   }
 }

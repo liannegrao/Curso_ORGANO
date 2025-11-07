@@ -9,9 +9,23 @@ body, html {
   --font-montserrat: 'Montserrat', sans-serif;
   --font-prata: 'Prata', serif;
 
-  --cor-primaria: #13d0e9;
-  --cor-secundaria: #0400ff;
+  --cor-primaria: #4441fdda;
+  --cor-secundaria: #00a2ffda;
 
   --font-weight-normal: 400;
   --font-weight-bold: 700;
+}
+
+.texto-titulo {
+  font-family: var(--font-prata);
+  font-size: 40px;
+  font-weight: var(--font-weight-normal);
+  line-height: 72px;
+  text-align: center;
+  color: var(--cor-primaria);
+}
+
+.linha-destaque {
+  display: block;
+  margin: 0 auto;
 }
