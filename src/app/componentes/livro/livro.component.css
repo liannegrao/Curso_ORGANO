@@ -1,0 +1,76 @@
+section{
+  width: 262px;
+  min-height: 382px;
+  margin: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  position: relative;
+  padding-top: 16px;
+
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  margin-left: 64px;
+
+}
+
+section .info-livro{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  overflow: hidden;
+}
+
+section .info-livro > * {
+margin: 8px;
+}
+
+.texto-h2{
+  font-family: var(--font-montserrat);
+  font-weight: var(--font-weight-bold);
+  font-size: 20px;
+  color: var(--cor-primaria);
+  line-height: 26px;
+  text-align: center;
+  max-width: 90%;
+}
+
+.texto-h3{
+  font-family: var(--font-montserrat);
+  font-weight: var(--font-weight-normal);
+  font-size: 16px;
+  color: var(--cor-secundaria);
+  line-height: 20px;
+  text-align: center;
+  max-width: 90%;
+}
+
+section .imagem {
+ width: 167px;
+  height: auto;
+}
+section img {
+  width: 167px;
+  height: auto;
+  margin-top: 9%;
+  margin-bottom: 20px;
+}
+
+.favorito-btn {
+  position: absolute;
+  top: 32px;
+  right: 12px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 28px;
+  color: #ff5252;
+  padding: 0;
+  outline: none;
+}
+.favorito-btn:hover {
+  opacity: 0.8;
+  transform: scale(1.1);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
